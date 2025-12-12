@@ -139,18 +139,20 @@ These increase the separability between oils with similar εᵣ but different ta
 
 ## **Test Accuracy:** **91.67% (4-class)**
 
-📌 **Include the following outputs:**
-
 ### **Confusion Matrix**
 
 ![4-class confusion matrix showing high purity and adulteration discrimination.](results/confusion_matrix.png)
 
 ### **Feature Importance Plot**
 
-**Insert Image:** `results/feature_importance.png`
-**Caption:** *Top 20 features ranked by XGBoost gain.*
+<p align="center">
+  <img src="results/feature_importance.png" width="600">
+  <br>
+  <em>Top 20 features ranked by XGBoost gain.</em>
+</p>
 
-Your top features:
+
+Top features:
 
 ```
 logBW_ratio_21        : 0.2951
@@ -170,8 +172,12 @@ df_res1               : 0.0249
 
 # **6. Model Interpretation (SHAP Analysis)**
 
-📌 **Insert Image:** `results/shap_interactions.png`
-**Caption:** *SHAP interaction plot highlighting how dual-band features jointly influence predictions.*
+<p align="center">
+  <img src="results/shap_interactions.png" width="650">
+  <br>
+  <em>SHAP interaction plot highlighting how dual-band features jointly influence predictions.</em>
+</p>
+
 
 Key findings:
 
@@ -226,16 +232,15 @@ Confidence Score: 0.92
 | Olive oil      | 3.10            | 0.33  |
 | Flaxseed oil   | 2.40            | 0.03  |
 
-📌 **Insert Table for Reference** *(use in report)*
 
 ---
 
 # **9. Results Summary**
 
-✔ **Accuracy:** **91.67% (4-class)**
-✔ **F1-score (avg):** 0.92
-✔ **Band-2 features dominate classification**
-✔ **Physics-guided features outperform raw-signal ML**
+✔ **Accuracy:** **91.67% (4-class)** <br>
+✔ **F1-score (avg):** **0.92** <br>
+✔ **Band-2 features dominate classification** <br>
+✔ **Physics-guided features outperform raw-signal ML** <br>
 ✔ **Sensor detects adulteration reliably even at varying sample heights**
 
 ---
