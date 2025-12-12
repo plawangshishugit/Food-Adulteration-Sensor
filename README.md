@@ -45,7 +45,7 @@ A machine-learning model trained on extracted resonance parameters enables fully
 A microstrip transmission line (25 mm length, 4.5 mm width) carries the excitation signal, while CSRR structures etched on the ground plane create sharp resonant notches.
 
 <p align="center">
-  <img width="7144" height="4256" src="https://github.com/user-attachments/assets/af83492a-954a-4f2f-b7c7-532d2dcc16d9" />
+  <img  width="450" src="https://github.com/user-attachments/assets/af83492a-954a-4f2f-b7c7-532d2dcc16d9" />
   <br>
   <em>Top view of the microstrip transmission line showing dimensions, the CSRR window, and the sample interface.</em>
 </p>
@@ -61,7 +61,7 @@ The ground plane contains three CSRR units:
 * Two **side CSRRs** (stabilizing the field and improving sensitivity)
 
 <p align="center">
-<img width="7104" height="4260" alt="image" src="https://github.com/user-attachments/assets/2472f6d9-fefd-4a42-9fb6-cabe6a7336ab" />
+<img  width="450" alt="image" src="https://github.com/user-attachments/assets/2472f6d9-fefd-4a42-9fb6-cabe6a7336ab" />
 <br>
 <em>Ground plane showing single-band and dual-band CSRR configurations.</em>
 </p>
@@ -73,7 +73,7 @@ The ground plane contains three CSRR units:
 A PLA enclosure with internal cavity (10 mm × 11 mm) is used to place the oil sample above the sensitive region.
 
 <p align="center">
-<img width="7104" height="4256" alt="image" src="https://github.com/user-attachments/assets/ae550dd0-7676-4a6f-b8de-e58ebef6be61" />
+<img  width="450"  alt="image" src="https://github.com/user-attachments/assets/ae550dd0-7676-4a6f-b8de-e58ebef6be61" />
 <br>
 <em>PLA sample holder positioned above the transmission line for dielectric interaction.</em>
 </p>
@@ -94,7 +94,7 @@ The VNA generates |S₂₁| vs. frequency response containing **two notches**:
 * **Band 2 (≈ 2.40–2.55 GHz)**
 
 <p align="center">
-<img width="7564" height="3620" alt="image" src="https://github.com/user-attachments/assets/58e23736-652a-4fd2-8999-df80e13bb95b" />
+<img  width="450" alt="image" src="https://github.com/user-attachments/assets/58e23736-652a-4fd2-8999-df80e13bb95b" />
 <br>
 <em>Dual-band S₂₁ curves for various sample heights.</em>
 
@@ -141,12 +141,17 @@ These increase the separability between oils with similar εᵣ but different ta
 
 ### **Confusion Matrix**
 
-![4-class confusion matrix showing high purity and adulteration discrimination.](results/confusion_matrix.png)
+<p align="center">
+  <img src="results/confusion_matrix.png" width="450">
+  <br>
+  <em>4-class confusion matrix showing high purity and adulteration discrimination.</em>
+</p>
+
 
 ### **Feature Importance Plot**
 
 <p align="center">
-  <img src="results/feature_importance.png" width="600">
+  <img src="results/feature_importance.png"  width="450">
   <br>
   <em>Top 20 features ranked by XGBoost gain.</em>
 </p>
@@ -173,7 +178,7 @@ df_res1               : 0.0249
 # **6. Model Interpretation (SHAP Analysis)**
 
 <p align="center">
-  <img src="results/shap_interactions.png" width="650">
+  <img src="results/shap_interactions.png"  width="450">
   <br>
   <em>SHAP interaction plot highlighting how dual-band features jointly influence predictions.</em>
 </p>
@@ -246,14 +251,34 @@ Confidence Score: 0.92
 ---
 
 # **10. Conclusion**
+<p align="justify"> This work presents a comprehensive and highly effective framework that unites <strong>advanced microwave sensing</strong> with <strong>physics-informed machine learning</strong> to address the critical challenge of edible oil adulteration. The proposed <strong>dual-band CSRR-loaded sensor</strong> demonstrates exceptional sensitivity to dielectric variations, enabling extraction of rich electromagnetic signatures that single-band sensors inherently fail to capture. By integrating these features with a carefully engineered <strong>delta-physics feature model</strong>, the system achieves <strong>over 91% accuracy</strong> across four oil categories representing a major leap in non-destructive food-quality assessment. </p>
 
-This work demonstrates a powerful fusion of microwave engineering and machine learning:
+Unlike traditional chemical-based testing methods, this solution is:
+<ul>
+  <li><strong>Fast</strong>, delivering results in seconds</li>
+  <li><strong>Portable</strong>, requiring only a compact sensor and VNA</li>
+  <li><strong>Cost-effective</strong>, with no chemical reagents or consumables</li>
+  <li><strong>Repeatable</strong>, with stable dual-band resonances</li>
+  <li><strong>Interpretable</strong>, through SHAP-based explainability</li>
+  <li><strong>Scalable</strong>, enabling monitoring of adulteration levels across multiple heights and sample conditions</li>
+</ul>
 
-* Dual-band resonance significantly boosts sensitivity.
-* Physics-engineered features enable high-accuracy classification.
-* The system is fast, portable, and suitable for real-world food-adulteration testing.
-* Model interpretability confirms physically meaningful decision boundaries.
 
-This project establishes a complete pipeline—from sensor design and data acquisition to ML-based inference—forming a practical digital-food-safety tool.
+<p align="justify"> Importantly, the model’s interpretability confirms that the classifier relies on <strong>physically meaningful patterns</strong>, not black-box artifacts. Cross-band interactions, bandwidth ratios, resonance shifts, and Q-factor deltas parameters directly tied to permittivity (εᵣ) and loss tangent (tan δ) emerge as the most influential features, validating the scientific rigor of the approach. </p> <p align="justify"> Overall, this project delivers <strong>a complete end-to-end solution</strong>, from sensor design and numerical simulation to data acquisition, feature extraction, ML training, performance validation, and deployment. It demonstrates that microwave sensors, when enhanced with ML, can serve as <strong>powerful, real-world tools for combating food adulteration</strong>, enabling point-of-care diagnostics, industrial quality control, and affordable consumer-grade testing devices. </p>
+
+This work lays a strong foundation for next-generation <strong>AI-assisted microwave sensing platforms</strong>, with future potential in:
+
+<ul>
+  <li>Quantitative adulteration percentage estimation</li>
+  <li>Multi-adulterant detection</li>
+  <li>Broader liquid-food authentication (milk, honey, ghee, etc.)</li>
+  <li>On-device intelligence using tinyML</li>
+  <li>Smartphone-based IoT test systems</li>
+</ul>
+
+
+
+Thus, the presented dual-band microwave sensor coupled with a physics-aware ML model represents a **significant advancement in food-quality monitoring**, with the potential to become a **reliable, accessible, and transformative technology** for ensuring purity and public health.
 
 ---
+
